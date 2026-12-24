@@ -1,6 +1,6 @@
-dig_and_drop 1.8.0
-land_surveyor 0.14.2
-power_washer 1.2.0
-site_minimap 1.2.2
-tarp_your_load 1.2.0
-waypoint_beacons 1.0.1 675
+dig_and_drop 1.8.1
+land_surveyor 0.14.3
+power_washer 1.2.1
+site_minimap 1.2.3
+tarp_your_load 1.2.1
+waypoint_beacons 1.0.2 675
