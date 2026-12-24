@@ -1,4 +1,4 @@
-dig_and_drop 1.7.0
+dig_and_drop 1.7.1
 land_surveyor 0.14.2
 power_washer 1.2.0
 site_minimap 1.2.1
