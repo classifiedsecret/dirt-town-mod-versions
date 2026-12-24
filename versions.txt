@@ -1,5 +1,5 @@
 dig_and_drop 1.7.0
-land_surveyor 0.14.1
+land_surveyor 0.14.2
 power_washer 1.2.0
 site_minimap 1.2.1
 tarp_your_load 1.2.0
