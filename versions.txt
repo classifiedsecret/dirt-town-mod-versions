@@ -3,3 +3,4 @@ land_surveyor 0.14.0
 power_washer 1.1.0
 site_minimap 1.2.0
 tarp_your_load 1.1.0
+waypoint_beacons 1.0.0 675
