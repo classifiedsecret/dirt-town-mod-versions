@@ -1,3 +1,4 @@
+character_creator 1.0.0 953
 dig_and_drop 1.11.0
 extended_toolbelt 1.0.0 943
 land_surveyor 1.0.0
